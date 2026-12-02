@@ -67,12 +67,7 @@
 
     </main>
     <button class="btn-topo" aria-label="Voltar ao topo"><i data-lucide="chevron-up"></i></button>
-    <footer>
-
-    </footer>
-
-
-
+   
     <script type="text/javascript" src="src/js/jquery-1.11.0.min.js"></script>
     <script type="text/javascript" src="src/js/jquery-migrate-1.2.1.min.js"></script>
     <script type="text/javascript" src="slick/slick.min.js"></script>

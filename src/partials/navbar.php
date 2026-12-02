@@ -109,7 +109,7 @@
                 <a href="index.php#relatos">Relatos</a>
             </li>
             <li>
-                <a href="contato.php">Contato</a>
+                <a href="index.php?pagina=contato">Contato</a>
             </li>
         </ul>
     </ul>

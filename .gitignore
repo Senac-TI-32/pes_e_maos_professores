@@ -23,3 +23,5 @@ rad.json
 TestResults.xml
 .env
 vendor
+
+config/config.php

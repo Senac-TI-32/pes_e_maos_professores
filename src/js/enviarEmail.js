@@ -1,5 +1,5 @@
 async function enviarEmail(dados){
-    const resultado = await fetch("./backend/public/index.php",{
+    const resultado = await fetch("index.php?pagina=enviar",{
         method: "POST",
         body: JSON.stringify(dados)
     })

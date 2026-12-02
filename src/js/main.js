@@ -1,10 +1,9 @@
 import { mostraSlide } from './secoes/hero_slide.js'
-import { carregarNavbar } from './secoes/navbar.js'
 import { galeriaSection } from './secoes/galeria.js'
 import { relatosSection } from './secoes/relatos.js'
 import { footerSection } from './secoes/footer.js'
 
-function iniciarPaiginaHome(){
+function iniciarPaiginaHome() {
 
     mostraSlide()
     galeriaSection()
@@ -12,7 +11,7 @@ function iniciarPaiginaHome(){
     footerSection()
 }
 
-if(document.getElementById('hero')){
+if (document.getElementById('hero')) {
     iniciarPaiginaHome()
 }
 
@@ -48,15 +47,15 @@ if(document.getElementById('hero')){
 
 lucide.createIcons();
 const botaotopo = document.querySelector(".btn-topo")
-botaotopo.addEventListener("click", ()=>{
+botaotopo.addEventListener("click", () => {
     window.scrollTo(0, 0)
 })
 
-window.addEventListener("scroll", ()=>{
-    if(window.scrollY > 50){
+window.addEventListener("scroll", () => {
+    if (window.scrollY > 50) {
         botaotopo.style.display = 'flex'
     }
-    if(window.scrollY < 50){
+    if (window.scrollY < 50) {
         botaotopo.style.display = 'none'
     }
 
